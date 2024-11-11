@@ -20,7 +20,7 @@
 * 5 - Deve ser possível cadastrar e tirar elevadores.
 
 # 6. Gerenciar usuários:
-* 2 - Deve haver uma hierarquia de usuários, onde o master controla as ações de usuários padrões.
+* 2 - Deve haver uma hierarquia de usuários, onde o master controla as permissões de outros usuários.
 
 # 7. Visualizar logs:
 * 3 - Cada ação realizada por um usuário, independente de sua hierarquia, deve ser registrada em um log de ações;
