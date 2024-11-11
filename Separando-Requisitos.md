@@ -24,4 +24,4 @@
 
 # 7. Visualizar logs:
 * 3 - Cada ação realizada por um usuário deve ser registrada em um log de ações;
-* 13 - Juntamente do log, deve ser exibido o último login do usuári.
+* 13 - Juntamente do log, deve ser exibido o último login do usuário.
