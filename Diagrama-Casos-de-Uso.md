@@ -1,3 +1,6 @@
+
+![ElevadorCasos](https://github.com/user-attachments/assets/e508db01-828d-4de4-9485-20f629dd84ae)
+
 Casos
 |  Caso de uso |  Descrição | Código |
 |---|---|---|
