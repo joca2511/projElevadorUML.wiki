@@ -15,3 +15,13 @@
 # 4. Acionar emergência:
 * 10 - Caso haja incêndio, os elevadores deverão seguir para o térreo e manter as portas abertas;
 * 11 - Em caso de outras emergências, o elevador deve estacionar no andar mais próximo, abrir as portas para que os hóspedes saiam, depois deve fechar e permanecer fechado.
+
+# 5. Cadastrar novos elevadores:
+* 5 - Deve ser possível cadastrar e tirar elevadores.
+
+# 6. Gerenciar usuários:
+* 2 - Deve haver uma hierarquia de usuários, onde o master controla as ações de usuários padrões.
+
+# 7. Visualizar logs:
+* 3 - Cada ação realizada por um usuário, independente de sua hierarquia, deve ser registrada em um log de ações;
+* 13 - Juntamente do log, deve ser exibido o último login do usuário, independente de sua hierarquia.
