@@ -11,5 +11,7 @@
 ![diagramadoido drawio](https://github.com/user-attachments/assets/dee0d4e1-4aca-43c2-92dd-c8507f630a88)
 
 # UC_05: Cadastrar novos elevadores  
+![Cadastro Elevador](https://github.com/user-attachments/assets/d18628f8-b082-44e2-ab6c-870540ea19e6)
+
 # UC_06: Gerenciar usuários  
 # UC_07: Visualizar logs  
