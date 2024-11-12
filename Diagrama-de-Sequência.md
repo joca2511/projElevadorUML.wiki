@@ -14,5 +14,8 @@
 ![Cadastro Elevador](https://github.com/user-attachments/assets/d18628f8-b082-44e2-ab6c-870540ea19e6)
 
 # UC_06: Gerenciar usuários  
+## INCOMPLETOO
+![image](https://github.com/user-attachments/assets/48f99523-561d-4937-bcd3-5a8f23ce916f)
+
 # UC_07: Visualizar logs  
 ![UC_07](https://github.com/user-attachments/assets/61d1bb11-e16d-406a-868c-4065b7650ad6)
