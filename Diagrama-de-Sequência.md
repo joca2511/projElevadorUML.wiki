@@ -5,7 +5,10 @@
 
 # UC_02: Indicar andares e sentido  
 # UC_03: Configurar limites de elevador  
+
 # UC_04: Acionar emergência  
+![diagramadoido drawio](https://github.com/user-attachments/assets/dee0d4e1-4aca-43c2-92dd-c8507f630a88)
+
 # UC_05: Cadastrar novos elevadores  
 # UC_06: Gerenciar usuários  
 # UC_07: Visualizar logs  
