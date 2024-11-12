@@ -15,3 +15,4 @@
 
 # UC_06: Gerenciar usuários  
 # UC_07: Visualizar logs  
+![UC_07](https://github.com/user-attachments/assets/61d1bb11-e16d-406a-868c-4065b7650ad6)
