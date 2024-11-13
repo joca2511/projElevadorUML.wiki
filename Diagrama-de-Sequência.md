@@ -1,7 +1,7 @@
 ![ElevadorCasos](https://github.com/user-attachments/assets/e508db01-828d-4de4-9485-20f629dd84ae)
 
 # UC_01: Ir para andares  
-![UC_01](https://github.com/user-attachments/assets/e6501e53-98af-470a-bba6-5f1a39d17003)
+![UC_01](https://github.com/user-attachments/assets/e1332494-afda-4cd9-bfe9-c7e86c09d87c)
 
 
 # UC_02: Indicar andares e sentido  
