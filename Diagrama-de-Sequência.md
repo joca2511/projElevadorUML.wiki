@@ -11,8 +11,7 @@
 ![emergencia](https://github.com/user-attachments/assets/5f891d8d-dc2f-44aa-afb6-3f2f25e98372)
 
 # UC_05: Cadastrar novos elevadores  
-![Cadastro Elevador](https://github.com/user-attachments/assets/d18628f8-b082-44e2-ab6c-870540ea19e6)
-
+![image](https://github.com/user-attachments/assets/763ffe7d-c58a-4613-8e87-30eeadb58d5a)
 # UC_06: Gerenciar usuários  
 ## INCOMPLETOO
 ![image](https://github.com/user-attachments/assets/48f99523-561d-4937-bcd3-5a8f23ce916f)
