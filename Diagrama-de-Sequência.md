@@ -8,7 +8,7 @@
 # UC_03: Configurar limites de elevador  
 
 # UC_04: Acionar emergência  
-![diagramadoido drawio](https://github.com/user-attachments/assets/dee0d4e1-4aca-43c2-92dd-c8507f630a88)
+![emergencia](https://github.com/user-attachments/assets/5f891d8d-dc2f-44aa-afb6-3f2f25e98372)
 
 # UC_05: Cadastrar novos elevadores  
 ![Cadastro Elevador](https://github.com/user-attachments/assets/d18628f8-b082-44e2-ab6c-870540ea19e6)
