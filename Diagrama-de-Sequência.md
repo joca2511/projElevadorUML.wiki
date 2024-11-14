@@ -5,7 +5,7 @@
 
 # UC_02: Indicar andares e sentido  
 
-# UC_03: Configurar limites de elevador analisar para eliminar UC_03  
+# UC_03: Configurar limites de elevador (analisar para eliminar UC_03)
 ![UC_03](https://github.com/user-attachments/assets/ddab804f-e588-4ce8-8b77-723480debb0e)
 
 # UC_04: Acionar emergência  
