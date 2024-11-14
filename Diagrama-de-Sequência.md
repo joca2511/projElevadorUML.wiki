@@ -3,9 +3,10 @@
 # UC_01: Ir para andares  
 ![image](https://github.com/user-attachments/assets/3f719aa1-7332-4c4c-a4fa-46c7f64de762)
 
-
 # UC_02: Indicar andares e sentido  
-# UC_03: Configurar limites de elevador  
+
+# UC_03: Configurar limites de elevador analisar para eliminar UC_03  
+![UC_03](https://github.com/user-attachments/assets/ddab804f-e588-4ce8-8b77-723480debb0e)
 
 # UC_04: Acionar emergência  
 ![emergencia](https://github.com/user-attachments/assets/5f891d8d-dc2f-44aa-afb6-3f2f25e98372)
