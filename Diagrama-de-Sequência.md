@@ -9,12 +9,12 @@ antigo
 novo
 ![SequenciaCadastroEle](https://github.com/user-attachments/assets/1c0cceed-2334-4968-b46e-9147bb80cf99)
 
-# UC_04: Acionar emergência  
+# UC_03: Acionar emergência  
 ![diagramaseqemergencia drawio](https://github.com/user-attachments/assets/3dbc9379-30d8-43d7-b2b8-3b439509e314)
 
-# UC_06: Gerenciar usuários  
+# UC_04: Gerenciar usuários  
 ## INCOMPLETOO
 ![image](https://github.com/user-attachments/assets/48f99523-561d-4937-bcd3-5a8f23ce916f)
 
-# UC_07: Visualizar logs  
+# UC_05: Visualizar logs  
 ![UC_07](https://github.com/user-attachments/assets/61d1bb11-e16d-406a-868c-4065b7650ad6)
