@@ -9,7 +9,7 @@
 ![UC_03](https://github.com/user-attachments/assets/ddab804f-e588-4ce8-8b77-723480debb0e)
 
 # UC_04: Acionar emergência  
-![emergencia](https://github.com/user-attachments/assets/5f891d8d-dc2f-44aa-afb6-3f2f25e98372)
+![diagramaseqemergencia drawio](https://github.com/user-attachments/assets/3dbc9379-30d8-43d7-b2b8-3b439509e314)
 
 # UC_05: Cadastrar novos elevadores  
 antigo
