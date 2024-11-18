@@ -3,7 +3,7 @@
 # UC_01: Ir para andares  
 ![image](https://github.com/user-attachments/assets/3f719aa1-7332-4c4c-a4fa-46c7f64de762)
 
-# UC_02: Indicar andares e sentido  
+# UC_02: Cadastrar / configurar Elevadores:
 antigo
 ![image](https://github.com/user-attachments/assets/763ffe7d-c58a-4613-8e87-30eeadb58d5a)
 novo
