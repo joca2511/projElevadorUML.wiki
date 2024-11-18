@@ -1,4 +1,4 @@
-![ElevadorCasos](https://github.com/user-attachments/assets/e508db01-828d-4de4-9485-20f629dd84ae)
+![casosdeuso drawio](https://github.com/user-attachments/assets/e5afb7c2-ebe4-43c2-98f3-6884588a713c)
 
 # UC_01: Ir para andares  
 ![image](https://github.com/user-attachments/assets/3f719aa1-7332-4c4c-a4fa-46c7f64de762)
