@@ -4,10 +4,7 @@
 ![image](https://github.com/user-attachments/assets/3f719aa1-7332-4c4c-a4fa-46c7f64de762)
 
 # UC_02: Cadastrar / configurar Elevadores:
-antigo
 ![image](https://github.com/user-attachments/assets/763ffe7d-c58a-4613-8e87-30eeadb58d5a)
-novo
-![SequenciaCadastroEle](https://github.com/user-attachments/assets/1c0cceed-2334-4968-b46e-9147bb80cf99)
 
 # UC_03: Acionar emergência  
 ![diagramaseqemergencia drawio](https://github.com/user-attachments/assets/3dbc9379-30d8-43d7-b2b8-3b439509e314)
